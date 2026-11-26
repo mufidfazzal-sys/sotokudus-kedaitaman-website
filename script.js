@@ -563,6 +563,8 @@ const DEFAULT_DATA = {
 };
 
 // Global App State
+const CART_STORAGE_KEY = 'sodus_cart_items';
+const VOUCHER_STORAGE_KEY = 'sodus_cart_voucher';
 let siteData = JSON.parse(JSON.stringify(DEFAULT_DATA));
 let cart = [];
 let appliedVoucher = null;
@@ -1057,10 +1059,68 @@ function renderReservationSection() {
 // ==========================================
 // 7. CART & ORDER SYSTEM WITH VOUCHERS
 // ==========================================
+function loadCartState() {
+  try {
+    const rawCart = localStorage.getItem(CART_STORAGE_KEY);
+    cart = rawCart ? JSON.parse(rawCart) : [];
+    if (!Array.isArray(cart)) cart = [];
+  } catch (e) {
+    cart = [];
+  }
+
+  try {
+    const rawVoucher = localStorage.getItem(VOUCHER_STORAGE_KEY);
+    appliedVoucher = rawVoucher || null;
+  } catch (e) {
+    appliedVoucher = null;
+  }
+}
+
+function saveCartState() {
+  try {
+    localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(cart));
+    if (appliedVoucher) {
+      localStorage.setItem(VOUCHER_STORAGE_KEY, appliedVoucher);
+    } else {
+      localStorage.removeItem(VOUCHER_STORAGE_KEY);
+    }
+  } catch (e) {
+    console.warn('Gagal menyimpan keranjang:', e);
+  }
+}
+
+function goToMenuPage() {
+  document.querySelectorAll('.modal-overlay.active').forEach(m => m.classList.remove('active'));
+  const menuSection = document.getElementById('menu');
+  if (menuSection) {
+    menuSection.scrollIntoView({ behavior: 'smooth' });
+  } else {
+    window.location.href = 'menu.html';
+  }
+}
+
 function initCart() {
+  loadCartState();
+  updateCartBadge();
+  updateCartDisplay();
+
+  const voucherInput = document.getElementById('cartVoucherInput');
+  if (voucherInput && appliedVoucher) {
+    voucherInput.value = appliedVoucher;
+  }
+
+  window.addEventListener('storage', (e) => {
+    if (e.key === CART_STORAGE_KEY || e.key === VOUCHER_STORAGE_KEY) {
+      loadCartState();
+      updateCartBadge();
+      updateCartDisplay();
+    }
+  });
+
   // Toggle cart modal
   document.querySelectorAll('.cart-toggle-trigger').forEach(btn => {
     btn.addEventListener('click', () => {
+      loadCartState();
       const modal = document.getElementById('cartModal');
       if (modal) modal.classList.add('active');
       updateCartDisplay();
@@ -1103,6 +1163,7 @@ function addToCart(menuId) {
     });
   }
 
+  saveCartState();
   updateCartBadge();
   updateCartDisplay();
   showToast(`${item.name} ditambahkan ke pesanan! 🥣`);
@@ -1117,6 +1178,11 @@ function changeCartQty(menuId, delta) {
     cart.splice(idx, 1);
   }
 
+  if (cart.length === 0) {
+    appliedVoucher = null;
+  }
+
+  saveCartState();
   updateCartBadge();
   updateCartDisplay();
 }
@@ -1146,6 +1212,7 @@ function calculateCartTotals() {
       }
     } else {
       appliedVoucher = null; // Minimum order no longer met
+      saveCartState();
     }
   }
 
@@ -1189,6 +1256,7 @@ function applyVoucher() {
   }
 
   appliedVoucher = promo.code;
+  saveCartState();
   msgEl.className = 'cart-voucher-msg success';
   msgEl.textContent = `Voucher "${promo.code}" berhasil diterapkan! Diskon ${promo.discountPercent}% telah dihitung.`;
   showToast(`Voucher ${promo.code} aktif! 🎉`);
@@ -1207,7 +1275,10 @@ function updateCartDisplay() {
     emptyState.style.display = 'block';
     itemsList.style.display = 'none';
     orderForm.style.display = 'none';
-    appliedVoucher = null;
+    if (appliedVoucher) {
+      appliedVoucher = null;
+      saveCartState();
+    }
     return;
   }
 
@@ -1337,6 +1408,23 @@ function initModals() {
       }
     });
   });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      document.querySelectorAll('.modal-overlay.active').forEach(modal => {
+        modal.classList.remove('active');
+      });
+    }
+  });
+
+  const mainHeader = document.getElementById('mainHeader');
+  if (mainHeader) {
+    const syncHeaderScroll = () => {
+      mainHeader.classList.toggle('scrolled', window.scrollY > 10);
+    };
+    syncHeaderScroll();
+    window.addEventListener('scroll', syncHeaderScroll, { passive: true });
+  }
 
   // Mobile navbar toggle
   const hamburger = document.getElementById('hamburgerBtn');

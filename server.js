@@ -73,6 +73,12 @@ const server = http.createServer((req, res) => {
   // URL rewrites
   if (reqPath === '/' || reqPath === '') {
     reqPath = '/index.html';
+  } else if (reqPath === '/menu' || reqPath === '/menu/') {
+    reqPath = '/menu.html';
+  } else if (reqPath === '/galeri' || reqPath === '/galeri/') {
+    reqPath = '/galeri.html';
+  } else if (reqPath === '/kontak' || reqPath === '/kontak/') {
+    reqPath = '/kontak.html';
   } else if (reqPath === '/admin' || reqPath === '/admin/') {
     reqPath = '/admin.html';
   }

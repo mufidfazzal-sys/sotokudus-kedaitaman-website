@@ -63,6 +63,10 @@
   padding: 0;
 }
 
+@view-transition {
+  navigation: auto;
+}
+
 html {
   scroll-behavior: smooth;
   scroll-padding-top: calc(var(--header-height) + 16px);
@@ -697,6 +701,10 @@ button {
    ======================================================== */
 .section-common {
   padding: 75px 0;
+}
+
+.page-dedicated .section-common {
+  padding: 54px 0 80px;
 }
 
 .section-head {

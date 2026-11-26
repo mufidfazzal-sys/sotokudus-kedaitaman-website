@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu Khas - Soto Kudus Kedai Taman (SODUS) Surabaya</title>
+  <meta name="description" content="Daftar menu lengkap Soto Kudus Kedai Taman (SODUS) Surabaya: Soto Kudus ayam kampung & daging sapi, sate puyuh bacem, masakan Nusantara, minuman tradisional, dan paket katering.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="images/branding/logo.jpg">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Menu Khas - Soto Kudus Kedai Taman (SODUS) Surabaya">
+  <meta property="og:description" content="Pilihan lengkap Soto Kudus, sate bacem, masakan Nusantara, dan wedang rempah Kedai Taman Surabaya.">
+  <meta property="og:image" content="images/branding/logo.jpg">
+  <meta property="og:type" content="restaurant">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ================= TOP ANNOUNCEMENT BAR ================= -->
+  <div class="announcement-bar" id="topAnnouncementBar">
+    <span class="badge-open">BUKA PAGI</span>
+    <span id="announcementText">🌿 Buka Setiap Hari 06.00 – 22.00 WIB • Jl. Gayungsari Timur No. 7, Menanggal, Surabaya</span>
+  </div>
+
+  <!-- ================= PROMO STRIP BANNER ================= -->
+  <div class="promo-strip-banner" id="promoStripBanner" style="display: none;">
+    <div class="promo-strip-content">
+      <span id="promoStripText">🎁 Promo Diskon 15% Menu Favorit dengan Kode: SODUS15</span>
+      <button class="promo-strip-btn" id="promoStripBtn">Klaim Diskon</button>
+    </div>
+  </div>
+
+  <!-- ================= STICKY NAVBAR ================= -->
+  <header class="main-header" id="mainHeader">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-link" title="Soto Kudus Kedai Taman">
+        <img src="images/branding/logo.jpg" alt="Logo Soto Kudus Kedai Taman" class="brand-logo-img" id="brandLogoImg">
+        <div class="brand-text-wrap">
+          <span class="brand-title" id="brandTitle">SOTO KUDUS</span>
+          <span class="brand-sub" id="brandSub">Kedai Taman</span>
+        </div>
+      </a>
+
+      <!-- Navigation Menu -->
+      <nav>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html" class="nav-link">Tentang Kami</a></li>
+          <li><a href="menu.html" class="nav-link active">Menu Khas</a></li>
+          <li><a href="galeri.html" class="nav-link">Galeri</a></li>
+          <li><a href="kontak.html" class="nav-link">Alamat & Kontak</a></li>
+        </ul>
+      </nav>
+
+      <!-- Nav Actions -->
+      <div class="nav-actions">
+        <button class="cart-toggle-btn cart-toggle-trigger" title="Keranjang Pesanan" aria-label="Buka Keranjang Pesanan">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-badge-count">0</span>
+        </button>
+
+        <a href="menu.html" class="btn-primary" style="padding: 9px 20px; font-size: 0.88rem; display: inline-flex;">
+          Pesan Menu
+        </a>
+
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Buka Menu Navigasi">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-dedicated">
+    <!-- ================= HALAMAN 2: MENU LENGKAP ================= -->
+    <section class="section-common menu-section" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-subtitle">Daftar Pilihan Hidangan</span>
+          <h1 class="section-title">Menu Lezat <span>Kedai Taman</span></h1>
+          <p class="section-desc">
+            Dari semangkuk Soto Kudus hangat, aneka sate bacem pendamping, menu Nusantara seperti Tahu Gimbal Semarang dan Nasi Sambal Ibu, hingga wedang rempah tradisional.
+          </p>
+        </div>
+
+        <!-- Controls: Search & Category Filter Pills -->
+        <div class="menu-controls">
+          <div class="menu-search-wrapper">
+            <span class="menu-search-icon">🔍</span>
+            <input type="text" id="menuSearchInput" class="menu-search-input" placeholder="Cari menu favorit (cth: Soto, Sate Puyuh, Tahu Gimbal, Es Jeruk)..." autocomplete="off" />
+          </div>
+
+          <div class="menu-category-tabs">
+            <button class="category-tab-btn active" data-category="all">
+              ⭐ Semua Menu <span class="tab-count-badge">33</span>
+            </button>
+            <button class="category-tab-btn" data-category="soto">
+              🥣 Soto Kudus (SODUS) <span class="tab-count-badge">5</span>
+            </button>
+            <button class="category-tab-btn" data-category="lauk">
+              🍢 Sate & Lauk Pendamping <span class="tab-count-badge">10</span>
+            </button>
+            <button class="category-tab-btn" data-category="nusantara">
+              🍛 Masakan Nusantara <span class="tab-count-badge">7</span>
+            </button>
+            <button class="category-tab-btn" data-category="minuman">
+              🥤 Minuman & Jamu <span class="tab-count-badge">8</span>
+            </button>
+            <button class="category-tab-btn" data-category="katering">
+              🍱 Paket Katering <span class="tab-count-badge">3</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Menu Cards Grid -->
+        <div class="menu-grid" id="menuGrid">
+          <!-- Populated by script.js -->
+        </div>
+
+        <!-- Notes -->
+        <div style="margin-top: 40px; text-align: center; font-size: 0.9rem; color: var(--color-text-muted);">
+          <p>* Semua hidangan dimasak segar setiap hari menggunakan bahan-bahan alami berkualitas 100% Halal.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= MAIN FOOTER ================= -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h3>SOTO KUDUS KEDAI TAMAN</h3>
+          <p>
+            Kehangatan kuah kaldu rempah ayam kampung warisan asli kota Kudus berpadu dengan keteduhan suasana kedai taman yang hijau dan asri di Surabaya Selatan.
+          </p>
+          <div style="margin-top: 14px;">
+            <span class="badge-tag badge-white" style="font-size: 0.8rem;">🌿 100% Halal & Tanpa Bahan Pengawet</span>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigasi Halaman</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Halaman 1: Tentang & Filosofi</a></li>
+            <li><a href="menu.html">Halaman 2: Daftar Menu Lengkap</a></li>
+            <li><a href="galeri.html">Halaman 3: Galeri Hidangan & Suasana</a></li>
+            <li><a href="kontak.html">Halaman 4: Alamat, Kontak & Medsos</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Kontak & Outlet</h4>
+          <p style="font-size: 0.9rem; opacity: 0.9; margin-bottom: 8px;">
+            <strong>Lokasi:</strong><br>
+            Jl. Gayungsari Timur No. 7, Menanggal, Surabaya
+          </p>
+          <p style="font-size: 0.9rem; opacity: 0.9; margin-bottom: 8px;">
+            <strong>Jam Buka:</strong> 06.00 – 22.00 WIB
+          </p>
+          <p style="font-size: 0.9rem; opacity: 0.9;">
+            <strong>Telepon:</strong> (031) 8298832<br>
+            <strong>WhatsApp:</strong> 0851-5851-5332
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          © 2026 <strong>Soto Kudus Kedai Taman (SODUS)</strong>. Seluruh Hak Cipta Dilindungi.
+        </div>
+        <div>
+          Terinspirasi dari akun resmi Instagram @sotokudus_kedaitaman • <a href="admin.html" style="text-decoration: underline; opacity: 0.8; font-weight: 600;" title="Portal Pengelola Admin">Portal Admin</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= FLOATING ACTION BUTTONS ================= -->
+  <div class="floating-actions-container">
+    <button class="floating-btn floating-promo-btn" id="floatingPromoBtn" title="Promo Spesial Kedai Taman" style="display: none;">
+      <span>🎁 Promo 15%</span>
+    </button>
+
+    <a href="https://wa.me/6285158515332?text=Halo%20Soto%20Kudus%20Kedai%20Taman,%20saya%20mau%20order" target="_blank" rel="noopener noreferrer" class="floating-btn floating-wa-btn" id="floatingWaBtn" title="Chat WhatsApp Kedai">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm5.8 14.28c-.24.69-1.2 1.35-1.78 1.44-.54.09-1.22.13-3.66-.88-2.67-1.11-4.38-3.83-4.51-4.01-.13-.18-1.07-1.42-1.07-2.72 0-1.29.68-1.93.92-2.19.24-.26.53-.33.7-.33.18 0 .35.01.5.02.16.01.38-.06.59.45.22.53.75 1.83.82 1.96.07.13.11.29.02.47-.09.18-.13.29-.26.45-.13.16-.28.35-.4.47-.13.13-.27.28-.12.54.16.26.69 1.14 1.48 1.84 1.02.91 1.87 1.19 2.14 1.32.26.13.42.11.57-.07.16-.18.66-.77.84-1.03.18-.26.35-.22.59-.13.24.09 1.54.73 1.81.86.26.13.44.2.5.31.07.11.07.66-.17 1.35z"/></svg>
+      <span>Chat WA Kedai</span>
+    </a>
+
+    <button class="floating-btn floating-cart-btn cart-toggle-trigger" title="Buka Pesanan">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+      <span>Pesanan (<span class="cart-badge-count">0</span>)</span>
+    </button>
+  </div>
+
+  <!-- ================= MODAL: KERANJANG PESANAN & ORDER WA ================= -->
+  <div class="modal-overlay" id="cartModal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>🛒 Keranjang Pesanan Kedai Taman</h3>
+        <button class="modal-close-btn" aria-label="Tutup">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div id="cartEmptyState" style="text-align: center; padding: 32px 10px;">
+          <div style="font-size: 3rem; margin-bottom: 10px;">🥣</div>
+          <h4 style="font-family: var(--font-serif); color: var(--color-green-dark);">Keranjang Anda Masih Kosong</h4>
+          <p style="color: var(--color-text-muted); font-size: 0.9rem; margin-top: 6px;">
+            Yuk pilih semangkuk Soto Kudus hangat, sate telur puyuh bacem, atau minuman segar di daftar menu!
+          </p>
+          <button class="btn-primary" style="margin-top: 18px;" onclick="goToMenuPage()">
+            Pilih Menu Sekarang
+          </button>
+        </div>
+
+        <div id="cartItemsList" class="cart-items-list"></div>
+
+        <div id="cartOrderFormWrap" style="display: none;">
+          <!-- Voucher Coupon Input Section -->
+          <div class="cart-voucher-section">
+            <div style="font-weight: 700; font-size: 0.85rem; color: #15803d; margin-bottom: 6px;">Punya Kode Promo / Kupon?</div>
+            <div class="cart-voucher-row">
+              <input type="text" id="cartVoucherInput" class="cart-voucher-input" placeholder="Masukkan kode kupon..." />
+              <button type="button" id="cartApplyVoucherBtn" class="cart-voucher-btn">Terapkan</button>
+            </div>
+            <div id="cartVoucherMsg" class="cart-voucher-msg"></div>
+          </div>
+
+          <div class="cart-total-box">
+            <div class="cart-total-row">
+              <span>Subtotal Menu:</span>
+              <span id="cartSubtotalDisplay">Rp 0</span>
+            </div>
+            <div class="cart-discount-row" id="cartDiscountRow" style="display: none;">
+              <span>Diskon Voucher:</span>
+              <span id="cartDiscountDisplay">-Rp 0</span>
+            </div>
+            <div class="cart-total-row" style="margin-top: 8px; font-size: 1.15rem; color: var(--color-green-dark); border-top: 1px dashed #cbd5e1; padding-top: 8px;">
+              <span>Total Akhir:</span>
+              <span id="cartTotalDisplay">Rp 0</span>
+            </div>
+          </div>
+
+          <div style="margin-bottom: 18px;">
+            <div class="form-group" style="margin-bottom: 12px;">
+              <label for="orderCustomerName" style="font-weight: 700; font-size: 0.9rem;">Nama Pemesan:</label>
+              <input type="text" id="orderCustomerName" class="form-input" placeholder="Masukkan nama Anda..." />
+            </div>
+
+            <div class="form-group" style="margin-bottom: 12px;">
+              <label for="orderTypeSelect" style="font-weight: 700; font-size: 0.9rem;">Pilihan Layanan:</label>
+              <select id="orderTypeSelect" class="form-input">
+                <option value="Makan di Tempat (Dine-in)">Makan di Tempat (Dine-in Kedai Taman)</option>
+                <option value="Bungkus Bawa Pulang (Takeaway)">Bungkus Bawa Pulang (Takeaway)</option>
+                <option value="Pesan Antar / Delivery">Pesan Antar / Delivery ke Alamat</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="orderCustomerNotes" style="font-weight: 700; font-size: 0.9rem;">Catatan Khusus (Opsional):</label>
+              <input type="text" id="orderCustomerNotes" class="form-input" placeholder="Cth: Kuah dipisah, banyakin bawang putih goreng..." />
+            </div>
+          </div>
+
+          <button id="sendWhatsAppBtn" class="btn-primary" style="background-color: #25D366; width: 100%; font-size: 1.05rem;">
+            💬 Kirim Format Pesanan ke WhatsApp Kedai
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= MODAL: PROMO SPESIAL ================= -->
+  <div class="modal-overlay" id="promoModal">
+    <div class="promo-modal-card">
+      <div class="promo-modal-hero">
+        <img id="promoModalImg" src="images/menu/soto-kudus-campur.jpg" alt="Promo Spesial" class="promo-modal-img" />
+        <span id="promoModalBadge" class="promo-modal-badge">DISKON 15%</span>
+        <button class="modal-close-btn" style="position: absolute; top: 12px; right: 12px; background: rgba(0,0,0,0.5); color: #fff; width: 34px; height: 34px; border-radius: 50%;" aria-label="Tutup Promo">&times;</button>
+      </div>
+      <div class="promo-modal-body">
+        <h3 id="promoModalTitle" class="promo-modal-title">Promo Sarapan & Santap Nikmat Kedai Taman! 🌿</h3>
+        <p id="promoModalDesc" class="promo-modal-desc">Nikmati diskon 15% untuk setiap pemesanan via website Soto Kudus Kedai Taman dengan minimal belanja Rp 40.000!</p>
+
+        <div class="promo-voucher-box">
+          <div class="promo-voucher-code-wrap">
+            <div class="promo-voucher-label">KODE VOUCHER ANDA:</div>
+            <div id="promoModalCode" class="promo-voucher-code">SODUS15</div>
+          </div>
+          <button id="promoCopyBtn" class="btn-copy-voucher">Salin Kode</button>
+        </div>
+
+        <div id="promoModalValidity" class="promo-validity-text">Berlaku hingga 31 Desember 2026</div>
+
+        <button class="btn-primary" style="width: 100%; font-size: 0.95rem;" onclick="goToMenuPage()">
+          Pesan Menu Sekarang 🥣
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

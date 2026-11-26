@@ -37,7 +37,7 @@
   <!-- ================= STICKY NAVBAR ================= -->
   <header class="main-header" id="mainHeader">
     <div class="container nav-container">
-      <a href="#penjelasan" class="brand-link" title="Soto Kudus Kedai Taman">
+      <a href="index.html" class="brand-link" title="Soto Kudus Kedai Taman">
         <img src="images/branding/logo.jpg" alt="Logo Soto Kudus Kedai Taman" class="brand-logo-img" id="brandLogoImg">
         <div class="brand-text-wrap">
           <span class="brand-title" id="brandTitle">SOTO KUDUS</span>
@@ -48,10 +48,10 @@
       <!-- Navigation Menu -->
       <nav>
         <ul class="nav-menu" id="navMenu">
-          <li><a href="#penjelasan" class="nav-link active">Tentang Kami</a></li>
-          <li><a href="#menu" class="nav-link">Menu Khas</a></li>
-          <li><a href="#galeri" class="nav-link">Galeri</a></li>
-          <li><a href="#alamat" class="nav-link">Alamat & Kontak</a></li>
+          <li><a href="index.html" class="nav-link active">Tentang Kami</a></li>
+          <li><a href="menu.html" class="nav-link">Menu Khas</a></li>
+          <li><a href="galeri.html" class="nav-link">Galeri</a></li>
+          <li><a href="kontak.html" class="nav-link">Alamat & Kontak</a></li>
         </ul>
       </nav>
 
@@ -66,7 +66,7 @@
           <span class="cart-badge-count">0</span>
         </button>
 
-        <a href="#menu" class="btn-primary" style="padding: 9px 20px; font-size: 0.88rem; display: inline-flex;">
+        <a href="menu.html" class="btn-primary" style="padding: 9px 20px; font-size: 0.88rem; display: inline-flex;">
           Pesan Menu
         </a>
 
@@ -119,7 +119,7 @@
           </div>
 
           <div class="hero-actions">
-            <a href="#menu" class="btn-primary" id="heroCtaMenu">
+            <a href="menu.html" class="btn-primary" id="heroCtaMenu">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
               Buka Daftar Menu
             </a>
@@ -127,7 +127,7 @@
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
               Pesan via WhatsApp
             </button>
-            <a href="#alamat" class="btn-outline" id="heroCtaMaps">
+            <a href="kontak.html" class="btn-outline" id="heroCtaMaps">
               📍 Petunjuk Lokasi
             </a>
           </div>
@@ -202,321 +202,6 @@
         </div>
       </div>
     </section>
-
-    <!-- ================= HALAMAN 2: MENU LENGKAP ================= -->
-    <section class="section-common menu-section" id="menu">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-subtitle">Daftar Pilihan Hidangan</span>
-          <h2 class="section-title">Menu Lezat <span>Kedai Taman</span></h2>
-          <p class="section-desc">
-            Dari semangkuk Soto Kudus hangat, aneka sate bacem pendamping, menu Nusantara seperti Tahu Gimbal Semarang dan Nasi Sambal Ibu, hingga wedang rempah tradisional.
-          </p>
-        </div>
-
-        <!-- Controls: Search & Category Filter Pills -->
-        <div class="menu-controls">
-          <div class="menu-search-wrapper">
-            <span class="menu-search-icon">🔍</span>
-            <input type="text" id="menuSearchInput" class="menu-search-input" placeholder="Cari menu favorit (cth: Soto, Sate Puyuh, Tahu Gimbal, Es Jeruk)..." autocomplete="off" />
-          </div>
-
-          <div class="menu-category-tabs">
-            <button class="category-tab-btn active" data-category="all">
-              ⭐ Semua Menu <span class="tab-count-badge">33</span>
-            </button>
-            <button class="category-tab-btn" data-category="soto">
-              🥣 Soto Kudus (SODUS) <span class="tab-count-badge">5</span>
-            </button>
-            <button class="category-tab-btn" data-category="lauk">
-              🍢 Sate & Lauk Pendamping <span class="tab-count-badge">10</span>
-            </button>
-            <button class="category-tab-btn" data-category="nusantara">
-              🍛 Masakan Nusantara <span class="tab-count-badge">7</span>
-            </button>
-            <button class="category-tab-btn" data-category="minuman">
-              🥤 Minuman & Jamu <span class="tab-count-badge">8</span>
-            </button>
-            <button class="category-tab-btn" data-category="katering">
-              🍱 Paket Katering <span class="tab-count-badge">3</span>
-            </button>
-          </div>
-        </div>
-
-        <!-- Menu Cards Grid -->
-        <div class="menu-grid" id="menuGrid">
-          <!-- Populated by script.js -->
-        </div>
-
-        <!-- Notes -->
-        <div style="margin-top: 40px; text-align: center; font-size: 0.9rem; color: var(--color-text-muted);">
-          <p>* Semua hidangan dimasak segar setiap hari menggunakan bahan-bahan alami berkualitas 100% Halal.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= HALAMAN 3: GALERI FOTO ================= -->
-    <section class="section-common gallery-section" id="galeri">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-subtitle">Dokumentasi Visual</span>
-          <h2 class="section-title">Galeri Suasana & <span>Hidangan</span></h2>
-          <p class="section-desc">
-            Intip kelezatan semangkuk soto kudus hangat, lauk baceman menggiurkan, dan ketenangan suasana taman asri di Kedai Taman Surabaya.
-          </p>
-        </div>
-
-        <div class="gallery-grid" id="galleryGrid">
-          <div class="gallery-card" data-title="Soto Kudus Mangkuk Tradisional" data-desc="Kuah kaldu ayam kampung bening gurih kekuningan dengan taburan bawang putih goreng renyah dan perasan jeruk limau segar.">
-            <span class="gallery-badge">Menu Khas</span>
-            <img src="images/galeri/galeri-1-soto-kudus-hangat.jpg" alt="Soto Kudus Hangat" loading="lazy">
-            <div class="gallery-overlay">
-              <h4>Soto Kudus Ayam Kampung</h4>
-              <p>Kuah rempah bening gurih segar penghangat tubuh</p>
-            </div>
-          </div>
-
-          <div class="gallery-card" data-title="Deretan Sate Bacem & Lauk Pendamping" data-desc="Sate telur puyuh kecap, sate ati ampela, sate usus, dan perkedel kentang yang selalu siap menemani semangkuk soto Anda.">
-            <span class="gallery-badge">Lauk Pendamping</span>
-            <img src="images/galeri/galeri-2-sate-puyuh-lauk.jpg" alt="Sate Puyuh & Lauk" loading="lazy">
-            <div class="gallery-overlay">
-              <h4>Aneka Sate Bacem Gurih</h4>
-              <p>Pelengkap wajib penambah kenikmatan soto kudus</p>
-            </div>
-          </div>
-
-          <div class="gallery-card" data-title="Suasana Rindang Kedai Taman" data-desc="Tempat makan yang asri dengan pepohonan hijau, udara sejuk, dan suasana ramah keluarga di Gayungsari Surabaya.">
-            <span class="gallery-badge">Suasana Taman</span>
-            <img src="images/galeri/galeri-3-suasana-kedai-taman.jpg" alt="Suasana Kedai Taman" loading="lazy">
-            <div class="gallery-overlay">
-              <h4>Suasana Alam yang Sejuk</h4>
-              <p>Nyaman untuk sarapan pagi maupun makan malam santai</p>
-            </div>
-          </div>
-
-          <div class="gallery-card" data-title="Tahu Gimbal Khas Semarang" data-desc="Tahu goreng hangat dengan gimbal udang renyah, kubis segar, tauge, dan siraman bumbu kacang petis yang medok sedap.">
-            <span class="gallery-badge">Kuliner Pesisir</span>
-            <img src="images/galeri/galeri-4-tahu-gimbal-semarang.jpg" alt="Tahu Gimbal Semarang" loading="lazy">
-            <div class="gallery-overlay">
-              <h4>Tahu Gimbal Semarang</h4>
-              <p>Perpaduan petis udang dan bumbu kacang gurih mantap</p>
-            </div>
-          </div>
-
-          <div class="gallery-card" data-title="Penyajian Hangat & Higienis" data-desc="Setiap hidangan disajikan dengan standar kebersihan tinggi dan bumbu rempah racikan khas nusantara.">
-            <span class="gallery-badge">Otentik</span>
-            <img src="images/galeri/galeri-5-penyajian-khas.jpg" alt="Penyajian Otentik" loading="lazy">
-            <div class="gallery-overlay">
-              <h4>Cita Rasa Warisan Asli</h4>
-              <p>Disajikan hangat langsung dari kuali kaldu rempah</p>
-            </div>
-          </div>
-
-          <div class="gallery-card" data-title="Minuman Tradisional & Kopi" data-desc="Pilihan wedang uwuh hangat, jamu beras kencur, es jeruk peras alami, hingga es kopi susu gula aren.">
-            <span class="gallery-badge">Segar & Berkhasiat</span>
-            <img src="images/galeri/galeri-6-minuman-tradisional.jpg" alt="Minuman Tradisional" loading="lazy">
-            <div class="gallery-overlay">
-              <h4>Minuman Tradisional & Segar</h4>
-              <p>Pelepas dahaga dan penghangat badan sehabis bersantap</p>
-            </div>
-          </div>
-        </div>
-
-        <div style="margin-top: 40px; text-align: center;">
-          <a href="https://www.instagram.com/sotokudus_kedaitaman/?hl=en" target="_blank" rel="noopener noreferrer" class="btn-outline">
-            📸 Ikuti Instagram @sotokudus_kedaitaman
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= HALAMAN 4: ALAMAT, KONTAK & MEDSOS ================= -->
-    <section class="section-common location-section" id="alamat">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-subtitle">Lokasi & Informasi Lengkap</span>
-          <h2 class="section-title">Kunjungi & Hubungi <span>Kedai Taman</span></h2>
-          <p class="section-desc">
-            Berada di lokasi yang strategis di Surabaya Selatan, mudah dijangkau dari arah Masjid Nasional Al-Akbar, Graha Pena, maupun Tol Menanggal.
-          </p>
-        </div>
-
-        <div class="location-grid">
-          <!-- Information Card -->
-          <div class="location-info-card">
-            <div id="liveStatusBadge" class="location-badge-status status-open">
-              <span class="status-indicator-dot"></span> BUKA SEKARANG • 06.00 - 22.00 WIB
-            </div>
-
-            <h3 class="location-branch-name" id="locationBranchName">Soto Kudus Kedai Taman</h3>
-
-            <ul class="location-detail-list">
-              <li class="location-detail-item">
-                <div class="detail-icon-circle">📍</div>
-                <div class="detail-text">
-                  <h4>Alamat Lengkap</h4>
-                  <p id="locationAddressText">Jl. Gayungsari Timur No. 7, Menanggal, Kec. Gayungan, Kota Surabaya, Jawa Timur 60234 (Kawasan Masjid Agung Al-Akbar Surabaya)</p>
-                </div>
-              </li>
-
-              <li class="location-detail-item">
-                <div class="detail-icon-circle">⏰</div>
-                <div class="detail-text">
-                  <h4>Jam Operasional</h4>
-                  <p id="locationHoursText">Buka <strong>Setiap Hari</strong>: Pukul <strong>06.00 – 22.00 WIB</strong> (Pagi untuk sarapan hingga malam hari)</p>
-                </div>
-              </li>
-
-              <li class="location-detail-item">
-                <div class="detail-icon-circle">📞</div>
-                <div class="detail-text">
-                  <h4>Kontak Telepon & WhatsApp</h4>
-                  <p id="locationContactText">Telepon: <strong>(031) 8298832</strong><br>WhatsApp / Seluler: <strong>0851-5851-5332</strong></p>
-                </div>
-              </li>
-
-              <li class="location-detail-item">
-                <div class="detail-icon-circle">🍃</div>
-                <div class="detail-text">
-                  <h4>Fasilitas Kedai</h4>
-                  <p id="locationFacilitiesText">Area Parkir Luas, Suasana Taman Terbuka & Indoor, Musholla, Toilet Bersih, Meja Santai Keluarga, Pembayaran QRIS & Tunai.</p>
-                </div>
-              </li>
-            </ul>
-
-            <div style="display: flex; flex-wrap: wrap; gap: 12px;">
-              <a href="https://maps.google.com/?q=Soto+Kudus+Kedai+Taman+Jl.+Gayungsari+Timur+No.+7+Surabaya" target="_blank" rel="noopener noreferrer" class="btn-primary" id="locationGmapsBtn">
-                📍 Buka Rute Google Maps
-              </a>
-              <a href="https://wa.me/6285158515332?text=Halo%20Soto%20Kudus%20Kedai%20Taman,%20saya%20mau%20tanya%20arah%20lokasi" target="_blank" rel="noopener noreferrer" class="btn-outline" id="locationWaBtn">
-                💬 Chat WA Kedai
-              </a>
-            </div>
-          </div>
-
-          <!-- Embedded Map -->
-          <div class="map-wrapper">
-            <div class="map-header">
-              <h4>Peta Lokasi Kedai Taman Surabaya</h4>
-              <span class="badge-tag badge-white" style="font-size: 0.75rem;">Gayungsari, Surabaya</span>
-            </div>
-            <iframe 
-              id="locationMapIframe"
-              class="map-iframe"
-              title="Peta Lokasi Soto Kudus Kedai Taman Jl Gayungsari Timur Surabaya"
-              src="https://maps.google.com/maps?q=Jl.+Gayungsari+Timur+No.+7,+Menanggal,+Surabaya&t=&z=16&ie=UTF8&iwloc=&output=embed"
-              allowfullscreen="" 
-              loading="lazy" 
-              referrerpolicy="no-referrer-when-downgrade">
-            </iframe>
-          </div>
-        </div>
-
-        <!-- Contact Channels 4 Cards -->
-        <div class="contact-cards-grid">
-          <div class="contact-channel-card channel-wa">
-            <div class="channel-icon">💬</div>
-            <h4>WhatsApp Pemesanan</h4>
-            <p>Pemesanan meja, nasi kotak, maupun delivery fast response.</p>
-            <a href="https://wa.me/6285158515332?text=Halo%20Soto%20Kudus%20Kedai%20Taman,%20saya%20ingin%20memesan" target="_blank" rel="noopener noreferrer" class="btn-primary" style="width: 100%;">
-              0851-5851-5332
-            </a>
-          </div>
-
-          <div class="contact-channel-card channel-phone">
-            <div class="channel-icon">📞</div>
-            <h4>Telepon Outlet</h4>
-            <p>Hubungi saluran telepon resmi untuk info langsung kedai.</p>
-            <a href="tel:0318298832" class="btn-outline" style="width: 100%;">
-              (031) 8298832
-            </a>
-          </div>
-
-          <div class="contact-channel-card channel-ig">
-            <div class="channel-icon">📸</div>
-            <h4>Instagram Resmi</h4>
-            <p>Ikuti update harian, video suasana taman, dan promo spesial.</p>
-            <a href="https://www.instagram.com/sotokudus_kedaitaman/?hl=en" target="_blank" rel="noopener noreferrer" class="btn-outline" style="width: 100%;">
-              @sotokudus_kedaitaman
-            </a>
-          </div>
-
-          <div class="contact-channel-card channel-catering">
-            <div class="channel-icon">🍱</div>
-            <h4>Layanan Katering</h4>
-            <p>Melayani pesanan nasi tumpeng, syukuran, dan acara kantor.</p>
-            <a href="https://wa.me/6285158515332?text=Halo%20Kedai%20Taman,%20saya%20mau%20tanya%20paket%20catering%20acara" target="_blank" rel="noopener noreferrer" class="btn-outline" style="width: 100%;">
-              Konsultasi Katering
-            </a>
-          </div>
-        </div>
-
-        <!-- Online Delivery Section -->
-        <div class="delivery-partners-wrap">
-          <h3 style="font-family: var(--font-serif); font-size: 1.4rem; color: var(--color-green-dark); margin-bottom: 8px;">
-            Pesan Praktis Melalui Aplikasi Online Delivery
-          </h3>
-          <p style="color: var(--color-text-muted); font-size: 0.95rem;">
-            Cari <strong>"Soto Kudus Kedai Taman - Gayungsari"</strong> pada aplikasi favorit Anda:
-          </p>
-
-          <div class="delivery-badges-row">
-            <a href="https://gofood.link" target="_blank" rel="noopener noreferrer" class="delivery-badge-btn badge-gofood">
-              <span>🛵 Pesan di GoFood</span>
-            </a>
-            <a href="https://food.grab.com" target="_blank" rel="noopener noreferrer" class="delivery-badge-btn badge-grabfood">
-              <span>🏍️ Pesan di GrabFood</span>
-            </a>
-            <a href="https://shopee.co.id/shopeefood" target="_blank" rel="noopener noreferrer" class="delivery-badge-btn badge-shopeefood">
-              <span>🥡 Pesan di ShopeeFood</span>
-            </a>
-          </div>
-        </div>
-
-        <!-- Feedback & Reservation Form Box -->
-        <div class="feedback-box" id="reservationSection">
-          <h3 id="reservationTitle" style="font-family: var(--font-serif); font-size: 1.5rem; color: var(--color-green-dark); text-align: center; margin-bottom: 6px;">
-            Reservasi Meja / Pesan Katering
-          </h3>
-          <p id="reservationSubtitle" style="text-align: center; color: var(--color-text-muted); font-size: 0.92rem; margin-bottom: 20px;">
-            Silakan kirimkan permohonan reservasi tempat atau pertanyaan seputar katering acara Anda:
-          </p>
-
-          <div id="reservationNoticeBox" style="display: none; background: #fefce8; border: 1px dashed #eab308; padding: 10px 16px; border-radius: 8px; margin-bottom: 20px; font-size: 0.88rem; color: #854d0e; text-align: center;">
-            <span id="reservationNoticeText"></span>
-          </div>
-
-          <form id="feedbackForm">
-            <div class="form-grid">
-              <div class="form-group">
-                <label for="feedbackName" style="font-weight: 700; font-size: 0.9rem;">Nama Lengkap</label>
-                <input type="text" id="feedbackName" name="name" class="form-input" placeholder="Cth: Ibu Ratna" required />
-              </div>
-              <div class="form-group">
-                <label for="feedbackPhone" style="font-weight: 700; font-size: 0.9rem;">Nomor WhatsApp / HP</label>
-                <input type="tel" id="feedbackPhone" name="phone" class="form-input" placeholder="0812-xxxx-xxxx" required />
-              </div>
-              <div class="form-group full-width">
-                <label for="feedbackType" style="font-weight: 700; font-size: 0.9rem;">Keperluan</label>
-                <select id="feedbackType" name="type" class="form-input" style="font-weight: 600;">
-                  <option value="Reservasi Meja Makan">Reservasi Meja Makan Keluarga / Rombongan</option>
-                  <option value="Pesanan Nasi Kotak / Tumpeng">Pemesanan Nasi Kotak / Tumpeng Acara</option>
-                  <option value="Kritik & Saran">Kritik & Saran Layanan Kedai</option>
-                </select>
-              </div>
-              <div class="form-group full-width">
-                <label for="feedbackMessage" style="font-weight: 700; font-size: 0.9rem;">Pesan / Rincian Acara & Tanggal</label>
-                <textarea id="feedbackMessage" name="message" class="form-textarea" placeholder="Tuliskan tanggal kedatangan, perkiraan jumlah orang, atau catatan khusus..." required></textarea>
-              </div>
-            </div>
-
-            <button type="submit" id="reservationSubmitBtn" class="btn-primary" style="width: 100%;">
-              Kirimkan Permohonan Sekarang 🌿
-            </button>
-          </form>
-        </div>
-      </div>
-    </section>
   </main>
 
   <!-- ================= MAIN FOOTER ================= -->
@@ -536,10 +221,10 @@
         <div class="footer-col">
           <h4>Navigasi Halaman</h4>
           <ul class="footer-links">
-            <li><a href="#penjelasan">Halaman 1: Tentang & Filosofi</a></li>
-            <li><a href="#menu">Halaman 2: Daftar Menu Lengkap</a></li>
-            <li><a href="#galeri">Halaman 3: Galeri Hidangan & Suasana</a></li>
-            <li><a href="#alamat">Halaman 4: Alamat, Kontak & Medsos</a></li>
+            <li><a href="index.html">Halaman 1: Tentang & Filosofi</a></li>
+            <li><a href="menu.html">Halaman 2: Daftar Menu Lengkap</a></li>
+            <li><a href="galeri.html">Halaman 3: Galeri Hidangan & Suasana</a></li>
+            <li><a href="kontak.html">Halaman 4: Alamat, Kontak & Medsos</a></li>
           </ul>
         </div>
 
@@ -601,7 +286,7 @@
           <p style="color: var(--color-text-muted); font-size: 0.9rem; margin-top: 6px;">
             Yuk pilih semangkuk Soto Kudus hangat, sate telur puyuh bacem, atau minuman segar di daftar menu!
           </p>
-          <button class="btn-primary" style="margin-top: 18px;" onclick="document.getElementById('cartModal').classList.remove('active'); window.location.hash='#menu';">
+          <button class="btn-primary" style="margin-top: 18px;" onclick="goToMenuPage()">
             Pilih Menu Sekarang
           </button>
         </div>
@@ -685,23 +370,9 @@
 
         <div id="promoModalValidity" class="promo-validity-text">Berlaku hingga 31 Desember 2026</div>
 
-        <button class="btn-primary" style="width: 100%; font-size: 0.95rem;" onclick="document.getElementById('promoModal').classList.remove('active'); window.location.hash='#menu';">
+        <button class="btn-primary" style="width: 100%; font-size: 0.95rem;" onclick="goToMenuPage()">
           Pesan Menu Sekarang 🥣
         </button>
-      </div>
-    </div>
-  </div>
-
-  <!-- ================= MODAL: GALERI LIGHTBOX ================= -->
-  <div class="modal-overlay" id="galleryModal">
-    <div class="modal-card lightbox-card">
-      <div class="modal-header" style="background-color: transparent; border-bottom: 1px solid rgba(255,255,255,0.2);">
-        <h3 id="galleryModalTitle">Galeri Soto Kudus Kedai Taman</h3>
-        <button class="modal-close-btn" aria-label="Tutup">&times;</button>
-      </div>
-      <div style="padding: 16px;">
-        <img id="galleryModalImg" src="" alt="Pratinjau Galeri" class="lightbox-img" />
-        <p id="galleryModalDesc" style="color: #f0fdf4; font-size: 0.92rem; margin-top: 12px;"></p>
       </div>
     </div>
   </div>
